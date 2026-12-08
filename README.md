@@ -4,7 +4,7 @@
 
 | 폴더 | 누구를 위한 것 | 들어 있는 것 |
 | --- | --- | --- |
-| [`skills/`](skills/) | Claude와 Codex 둘 다 | 두 앱에서 똑같이 쓰는 스킬 (준비 중) |
+| [`skills/`](skills/) | Claude와 Codex 둘 다 | [lecture-review](skills/lecture-review/) — 긴 강의 녹화를 복습 영상·강의 노트·실습 안내서(HTML·PDF)로 만들어요 |
 | [`claude/`](claude/) | Claude Code 전용 | [token-meter](https://github.com/Jeong-HunHee/claude-token-meter) — 입력창 위에 토큰·금액과 5시간/주간 한도를 보여 줘요 |
 | [`codex/`](codex/) | Codex 전용 | [codex-meter](codex/codex-meter/) — Codex 입력창 위에 사용량과 5시간/주간 한도를 보여 줘요 |
 

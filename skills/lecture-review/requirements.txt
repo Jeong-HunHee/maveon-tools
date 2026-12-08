@@ -1,0 +1,4 @@
+faster-whisper>=1.1
+numpy
+scipy
+markdown>=3.4
